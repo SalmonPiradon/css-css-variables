@@ -5,3 +5,18 @@
 }
 
 /* Start coding here */
+:root{
+  --branding-color: #ff7f50;
+  --secondary-color: cornsilk;
+  --padding-lvl5: 20px;
+  --font-tripleextralarge : 100px;
+}
+
+.introduction{
+  background-color: var(--secondary-color);
+  padding: var(--padding-lvl5);
+}
+.introduction h1{
+  color: var(--branding-color);
+  font-size: var(--font-tripleextralarge);
+}
